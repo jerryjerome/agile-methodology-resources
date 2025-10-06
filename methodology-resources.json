@@ -1,0 +1,82 @@
+{
+  "foundational": [
+    {
+      "title": "The Scrum Guide – Official Source",
+      "url": "https://scrumguides.org",
+      "notes": "Canonical definition of Scrum: roles, events, artifacts.",
+      "tags": ["scrum", "foundation"]
+    },
+    {
+      "title": "Agile Alliance – Agile 101",
+      "url": "https://agilealliance.org/agile101",
+      "notes": "Agile values, principles, mindset.",
+      "tags": ["agile", "foundation"]
+    },
+    {
+      "title": "Atlassian Agile Coach",
+      "url": "https://www.atlassian.com/agile",
+      "notes": "Practical guides for Scrum, Kanban, ceremonies.",
+      "tags": ["agile", "practical"]
+    }
+  ],
+  "practical": [
+    {
+      "title": "Planview – Agile Methodologies: A Beginner’s Guide",
+      "url": "https://www.planview.com/resources/guide/agile-methodologies-a-beginners-guide/",
+      "notes": "Overview of Scrum, Kanban, XP, Lean.",
+      "tags": ["overview", "comparison"]
+    },
+    {
+      "title": "BrowserStack – Agile Development Methodologies: An Essential Guide",
+      "url": "https://www.browserstack.com/guide/agile-development-methodologies",
+      "notes": "Concise framework explanations.",
+      "tags": ["overview"]
+    },
+    {
+      "title": "AgileVelocity – Comprehensive Agile Methodology Guide",
+      "url": "https://agilevelocity.com/blog/a-comprehensive-guide-to-agile-methodology/",
+      "notes": "Transformation tactics and pitfalls.",
+      "tags": ["transformation"]
+    }
+  ],
+  "advanced": [
+    {
+      "title": "Scaled Agile Framework (SAFe)",
+      "url": "https://en.wikipedia.org/wiki/Scaled_agile_framework",
+      "notes": "Enterprise-level scaling of agile.",
+      "tags": ["scaling", "safe"]
+    },
+    {
+      "title": "Disciplined Agile Delivery (DAD)",
+      "url": "https://en.wikipedia.org/wiki/Disciplined_agile_delivery",
+      "notes": "Hybrid approach combining Scrum, Lean, DevOps.",
+      "tags": ["scaling", "dad"]
+    },
+    {
+      "title": "Implementing Large-Scale Agile Frameworks (Research)",
+      "url": "https://arxiv.org/abs/1901.08130",
+      "notes": "Empirical challenges in scaling agile.",
+      "tags": ["research", "scaling"]
+    },
+    {
+      "title": "A Framework for Assessing Agile Method Goodness (Research)",
+      "url": "https://arxiv.org/abs/1005.4123",
+      "notes": "Framework to evaluate agile implementations.",
+      "tags": ["research", "assessment"]
+    }
+  ],
+  "thought_leadership": [
+    {
+      "title": "Martin Fowler – Agile Articles",
+      "url": "https://martinfowler.com/agile.html",
+      "notes": "Deep essays and perspective.",
+      "tags": ["thought-leadership"]
+    },
+    {
+      "title": "Scrum.org Resources",
+      "url": "https://www.scrum.org/resources",
+      "notes": "Official Scrum content, whitepapers.",
+      "tags": ["scrum", "official"]
+    }
+  ]
+}
